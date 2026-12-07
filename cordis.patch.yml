@@ -1,0 +1,11 @@
+# dot-notify-skill bundle patch: inserts the host plugin row into the profile
+# and defaults the configuration. The settings page lives in the client half
+# which rides the package's dsh.client manifest.
+- insert:
+    - id: dot-notify-skill
+      name: '@local/dot-notify-skill'
+      config:
+        server: ''
+        device_id: null
+        agent: null
+        enabled: true
